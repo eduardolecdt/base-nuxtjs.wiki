@@ -26,7 +26,7 @@ Este projeto foi desenvolvido para facilitar a criação de aplicações baseada
 ✅ Equipes que buscam um projeto **modular e escalável**  
 ✅ Quem deseja aprender **NuxtJS na prática**  
 
-Confira o código no GitHub: [Base NuxtJS 3 - EduSites](https://github.com/luxodd/LandingPage)
+Confira o código no GitHub: [Base NuxtJS 3 - EduSites](https://github.com/eduardolecdt/base-nuxtjs)
 
 ---
 
@@ -36,7 +36,7 @@ Para configurar e rodar o projeto, siga os passos abaixo:
 
 1️⃣ Clone o repositório:
 ```sh
-git clone -b edusites --single-branch https://github.com/luxodd/LandingPage.git
+git clone -b edusites --single-branch https://github.com/eduardolecdt/base-nuxtjs.git
 ```
 
 2️⃣ Instale as dependências com **pnpm**:
